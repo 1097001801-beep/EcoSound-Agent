@@ -1,0 +1,6 @@
+source_file,start_sec,end_sec,species,confidence,snr,fmin_hz,fmax_hz,frequency_overlap,site,date
+DH01_20240518_063000.wav,12.4,15.8,Alcippe hueti,0.86,12.5,1800,7200,0.82,DH01,2024-05-18
+DH01_20240518_063000.wav,18.2,20.0,Alcippe hueti,0.78,10.3,1700,7100,0.76,DH01,2024-05-18
+DH01_20240518_063000.wav,320.0,323.2,Pycnonotus sinensis,0.68,8.1,1200,6500,0.71,DH01,2024-05-18
+DH02_20240518_070000.wav,48.1,51.0,Unknown species,0.18,5.2,1000,4000,0.20,DH02,2024-05-18
+DH02_20240518_070000.wav,102.5,105.3,Copsychus saularis,0.52,4.8,1500,7000,0.66,DH02,2024-05-18
